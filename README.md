@@ -4,4 +4,4 @@
 
 В репозитории находится готовая статическая сборка. GitHub Pages публикует содержимое ветки `main` из корня репозитория.
 
-Исходники этой сборки: [cv-landing, коммит `de5b663`](https://github.com/DonMiguel66/cv-landing/commit/de5b663cd458d5d1acbe62fe0e7214fb28afa93e).
+Исходники этой сборки: [cv-landing, коммит `df64c82`](https://github.com/DonMiguel66/cv-landing/commit/df64c824f2d57a0fd26e5e9b5da702f14d65d03f).
